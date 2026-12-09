@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 371" width="700" height="371" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" role="img" aria-labelledby="t d">
   <title id="t">Cannon a waves on a right atrial tracing during atrioventricular dissociation</title>
   <desc id="d">An ECG in which the P waves march at their own rate, independent of slower, wide QRS complexes, above a right atrial pressure tracing. Most a waves are small. Whenever a P wave falls during ventricular systole the atrium contracts against a closed tricuspid valve and the tracing shows a single very tall a wave, near 22 mmHg, called a cannon a wave. Two such waves are marked. The v waves and y descents between them are normal.</desc>
   <!-- Topic 3 question 5. P times are generated independently of the QRS so the cannon waves land wherever atrial systole meets a closed valve. -->
-  <rect width="700" height="371" fill="#ffffff"/>
+  <rect width="700" height="340" fill="#ffffff"/>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#1a1d21">
     <rect x="106.3" y="36.0" width="44.3" height="222.0" fill="#e6ecf3" stroke="none" rx="0"/>
     <rect x="150.6" y="36.0" width="122.7" height="222.0" fill="#f2f5f8" stroke="none" rx="0"/>
@@ -44,10 +44,5 @@
     <text x="539.1" y="203.5" font-size="12" fill="#5a626b" text-anchor="middle" font-weight="normal">a</text>
     <text x="629.2" y="124.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="bold">cannon a</text>
     <text x="78.7" y="44.0" font-size="11" fill="#5a626b" text-anchor="start" font-weight="normal">P waves at their own rate</text>
-    <text x="70.0" y="284.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">The atrium contracts against a closed tricuspid valve and the whole force of that contraction appears in</text>
-    <text x="70.0" y="299.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">the atrial pressure. Seen in complete heart block, ventricular tachycardia with dissociation,</text>
-    <text x="70.0" y="314.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">ventricular pacing, and other rhythms where atrial and ventricular systole coincide.</text>
-    <text x="70.0" y="332.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">Tricuspid stenosis gives tall but regular a waves. Atrial fibrillation abolishes the a wave altogether,</text>
-    <text x="70.0" y="347.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">and tamponade blunts the y descent rather than raising the a wave.</text>
   </g>
 </svg>
