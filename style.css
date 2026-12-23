@@ -150,3 +150,65 @@ footer.site{margin:40px 0 60px;color:#9aa0a7;font-size:12.5px;text-align:center}
 .member img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
 .member figcaption{margin-top:10px;font-weight:600;color:var(--navy)}
 @media(max-width:640px){.team{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}.brand span{display:none}}
+/* Header: brand links home, and the menu replaces the old stepper pills (2026-12-23).
+   The .stepper and .levelchip rules above are kept for the Core drafts, which
+   still use them on the core-draft branch. */
+a.brand:hover{text-decoration:none}
+.top .wrap{position:relative}
+.modmenu{margin-left:14px}
+.modmenu summary{list-style:none;cursor:pointer;color:#fff;font-size:13.5px;padding:5px 12px;border-radius:20px;background:var(--red);white-space:nowrap;user-select:none}
+.modmenu summary::-webkit-details-marker{display:none}
+.modmenu summary::after{content:"";display:inline-block;margin-left:8px;border:5px solid transparent;border-top-color:#fff;border-bottom-width:0;vertical-align:middle}
+.modmenu[open] summary::after{transform:rotate(180deg)}
+.modmenu summary b{font-weight:600}.modmenu summary span{opacity:.9}
+.modlist{position:absolute;right:22px;top:calc(100% + 6px);width:300px;max-width:calc(100vw - 44px);max-height:calc(100vh - 80px);overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.2);padding:8px}
+.modlist a{display:block;padding:7px 12px;border-radius:6px;font-size:14.5px;color:var(--ink)}
+.modlist a:hover{background:#eef2f7;text-decoration:none}
+.modlist a.sub{padding-left:30px;font-size:13.5px;color:var(--muted)}
+.modlist a.par{font-weight:700;color:var(--navy)}
+.modlist a.cur,.modlist a.sub.cur{background:var(--navy);color:#fff;font-weight:600}
+.modlist .mlabel{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);padding:10px 12px 4px}
+.modlist hr{border:0;border-top:1px solid var(--line);margin:6px 0}
+footer.site a{color:inherit;text-decoration:underline}
+@media(max-width:640px){.modmenu summary span{display:none}}
+/* Home page (2026-12-23) */
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:10px 18px;border-radius:8px;transition:transform .15s,box-shadow .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.22)}
+.btn.ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.55)}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.navy{background:var(--navy);white-space:nowrap}
+.hero .herobg{min-height:300px;object-fit:cover}
+.hero p.herocta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;text-shadow:none;opacity:1}
+main.home{padding:8px 0 0}
+main.home section{padding:26px 0}
+main.home h2{margin-top:0}
+main.home h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.lvl{transition:transform .15s,box-shadow .15s}
+a.lvl:hover{text-decoration:none;transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,58,95,.16)}
+.lvl .meta{font-size:12.5px;font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.8px;margin:0 0 12px}
+.lvl.soon{opacity:.72}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.s3{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:10px;padding:18px 18px 6px;position:relative;overflow:hidden}
+.s3 .big{position:absolute;right:10px;top:-14px;font-size:84px;font-weight:800;line-height:1;color:var(--navy);opacity:.07}
+.s3 p{font-size:15px;color:#33383e}
+.modgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.mod{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.mod:hover{text-decoration:none;border-color:var(--navy2);transform:translateX(3px);box-shadow:0 4px 14px rgba(31,58,95,.1)}
+.mod .num{flex:0 0 38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.mod .t{font-size:15px;font-weight:600;line-height:1.35}
+.mod .t small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.teamband{position:relative;overflow:hidden;background:linear-gradient(135deg,#16293f,#1f3a5f 55%,#2b4d7a);color:#fff;margin:14px 0}
+main.home section.teamband{padding:44px 0 64px}
+.teamband::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;opacity:.4;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='60' viewBox='0 0 240 60'%3E%3Cpath d='M0,50 C8,50 12,48 16,43 C22,31 26,8 34,7 C42,6 46,22 54,29 C58,32 61,27 65,26 C70,25 74,30 84,34 C120,45 180,49 240,50' fill='none' stroke='%23ff8a7a' stroke-width='2'/%3E%3C/svg%3E") repeat-x;animation:sweep 4.8s linear infinite}
+@keyframes sweep{to{background-position-x:-240px}}
+@media(prefers-reduced-motion:reduce){.teamband::after{animation:none}.btn,.lvl,.mod{transition:none}}
+.teamband .wrap{display:flex;align-items:center;gap:34px;position:relative;z-index:1}
+.tb-photos{display:flex;flex:0 0 auto}
+.tb-photos img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:3px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.35);background:#fff}
+.tb-photos img+img{margin-left:-22px}
+.teamband .eyebrow{color:#ff8a7a}
+main.home .teamband h2{color:#fff;border-left-color:#ff8a7a;font-size:26px}
+.teamband p{opacity:.92}
+.fbcta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:18px 20px}
+.fbcta p{margin:0;font-size:15px;color:#33383e}
+@media(max-width:640px){.steps3,.modgrid{grid-template-columns:1fr}.teamband .wrap,.fbcta{flex-direction:column;align-items:flex-start}.tb-photos img{width:92px;height:92px}}

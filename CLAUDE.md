@@ -85,8 +85,13 @@ cards and every "Module C" cross-reference in a Novice page point to
 `construction.html`. When a Core page is released, repoint its cross-references.
 Never run `git rm i*.html`: the pattern also matches `index.html`.
 
-Every page carries a Feedback link in the header (`a.fb`, to `feedback.html`).
-New pages must include it. `team.html` is linked from the home page only, at
+Every page carries the same header: the HemoSim brand linking to `index.html`,
+the menu (`details.modmenu`, which replaced the stepper pills on 2026-12-23 and
+lists Home, the Novice modules with the N7 topics, and the Disclaimer), and the
+Feedback link (`a.fb`). Every page ends with the one-line disclaimer footer and
+`site.js`, which only closes the menu. New pages must include all of these, and a
+new module must be added to the menu on every page. `disclaimer.html` is Neal's
+to approve: do not change its wording without asking. `team.html` is linked from the home page only, at
 Neal's request.
 
 ## Working agreement
