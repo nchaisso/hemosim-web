@@ -2,10 +2,47 @@
 
 <figure class="fig"><img class="w400" src="img/n5-curves-operating-point.png" alt="A downward-sloping venous return curve and an upward-rising cardiac function curve drawn on axes of flow against right atrial pressure, crossing at a single operating point marked by a red dot."><figcaption>Because the same volume of blood going into the heart must exit, it is possible to overlap the venous return and cardiac function curves to determine a patient's cardiac output (flow) and RAP (red dot). These curves will shift based on therapeutic or physiologic perturbations to cardiac function or venous return. Produced for HemoSim.</figcaption></figure>
 
+<div class="ask ask-choice">
+<p class="ask-tag">Predict first</p>
+<p class="ask-stem">Two patients each have a RAP that rose from 6 to 12 mmHg over the past hour. In the first, cardiac output rose. In the second, it fell. What best explains the difference?</p>
+<ol class="ask-opts">
+<li><span class="ask-opt">One of the measurements must be wrong. RAP is preload, so a higher RAP should always bring a higher cardiac output.</span><span class="ask-fb">That is the cardiac function curve read on its own. Along that curve a higher RAP does buy more output. But RAP also rises when the heart weakens and blood backs up behind it, and then output falls as RAP climbs.</span></li>
+<li><span class="ask-opt">The first patient's result is the suspect one. RAP is the backpressure to venous return, so a higher RAP should always bring a lower cardiac output.</span><span class="ask-fb">That is the venous return curve read on its own. Along that curve a higher RAP does oppose return. But when the whole curve shifts right, because volume or venous tone has raised P<sub>ms</sub>, the crossing lands at a higher RAP and a higher output together.</span></li>
+<li data-correct><span class="ask-opt">The venous return curve shifted right in the first patient. The cardiac function curve shifted down in the second.</span><span class="ask-fb">A rightward shift of the venous return curve moves the crossing up along the cardiac function curve, so RAP and output rise together. A downward shift of the cardiac function curve moves the crossing down along the venous return curve, so RAP rises while output falls. The same change in RAP carries two opposite meanings, and the next paragraph names them.</span></li>
+<li><span class="ask-opt">The second patient was on the flat part of the cardiac function curve.</span><span class="ask-fb">The flat part explains an output that fails to rise with a higher RAP. It does not explain an output that falls. For output to fall as RAP climbs, the cardiac function curve itself has to move down.</span></li>
+</ol>
+</div>
+
 <p>A real source of confusion resolves here. RAP appears on both curves but means opposite things. On the cardiac function curve it is <b>preload</b>, a surrogate for myocyte stretch, so a higher RAP buys more cardiac output. On the venous return curve it is a <b>backpressure</b> opposing venous return, so a higher RAP buys a lower cardiac output.</p>
 
 <h2>Where they meet: the operating point</h2>
 <p>Because what goes in must come out, the patient must live at the one point where the two curves cross. That intersection fixes both the cardiac output and the RAP at once, and it is the payoff of the whole module: every therapy moves one of the curves. A <b>fluid bolus</b> or a <b>vasopressor</b> raises the mean systemic filling pressure (P<sub>ms</sub>), the average pressure distending the venous reservoir that drives blood back toward the heart, and slides the venous return curve right. An <b>inotrope</b> lifts the cardiac-function curve, and relieving a high afterload does the same. Predict the new crossing before you act, then check whether the patient landed there, and an intervention becomes an experiment with a stated hypothesis.</p>
+<div class="ask ask-curves">
+<p class="ask-tag">Move the curves</p>
+<p class="ask-lead">Now do it yourself. For each of the three situations below, set where you think each curve goes and watch the crossing move. Then check your prediction.</p>
+<div class="ask-scn" data-name="Blood loss" data-vr="left" data-slope="same" data-cf="same">
+<p class="ask-scnstem"><b>Acute blood loss.</b> A trauma patient bleeds briskly. Consider only the volume lost, before the body has had time to compensate.</p>
+<p class="ask-fb" data-for="vr">It slides left. Blood loss shrinks the stressed volume, so P<sub>ms</sub> falls and the x-intercept moves left with it.</p>
+<p class="ask-fb" data-for="slope">No change. The slope is set by venous resistance, and losing volume does not alter it.</p>
+<p class="ask-fb" data-for="cf">It stays put. The pump is the same pump. It is simply being offered less.</p>
+<p class="ask-sumtext">The crossing moves down and to the left: a lower cardiac output at a lower RAP. Hold on to that pair, because it is the hypovolemic row of the grid further down.</p>
+</div>
+<div class="ask-scn" data-name="Pump failure" data-vr="same" data-slope="same" data-cf="down">
+<p class="ask-scnstem"><b>Pump failure.</b> A large myocardial infarction abruptly weakens the left ventricle. Consider only the loss of contractility.</p>
+<p class="ask-fb" data-for="vr">It stays put. P<sub>ms</sub> depends on the volume in the reservoir and the tone of the veins, not on the heart.</p>
+<p class="ask-fb" data-for="slope">No change. Nothing has happened to venous resistance.</p>
+<p class="ask-fb" data-for="cf">It moves down. With less contractility, any given preload yields a lower output.</p>
+<p class="ask-sumtext">The crossing slides down along the venous return curve: cardiac output falls while RAP rises. That is the second patient in the question at the top of this page, and it is the cardiac row of the grid.</p>
+</div>
+<div class="ask-scn" data-name="Sepsis" data-vr="left" data-slope="steeper" data-cf="up">
+<p class="ask-scnstem"><b>Sepsis.</b> Vessels dilate throughout the circulation, and the body answers with a catecholamine surge. This time more than one thing moves.</p>
+<p class="ask-fb" data-for="vr">It slides left. Dilated venules hold more blood without being stretched, so stressed volume becomes unstressed volume and P<sub>ms</sub> falls.</p>
+<p class="ask-fb" data-for="slope">Steeper. Vasodilation lowers venous resistance, and the slope is the inverse of that resistance.</p>
+<p class="ask-fb" data-for="cf">It moves up. The catecholamine response raises contractility.</p>
+<p class="ask-sumtext">Three shifts, and the crossing settles at a low RAP with a preserved or high cardiac output. The worked example further down walks through the same three steps, and the distributive row of the grid records where they end.</p>
+</div>
+</div>
+
 <!-- Figure placeholder removed: the overlaid venous return / cardiac function
      figure it called for is now supplied above as img/n5-curves-operating-point.png -->
 
@@ -20,6 +57,56 @@
 
 <h2>From the equation to the grid</h2>
 <p>Evaluate the measurable variables in those equations and you will realize that each kind of shock leaves a fingerprint. In other words, the shock-type grid that we introduced in the previous module is not a table to memorize, but the readout of the physiology above.</p>
+
+<div class="ask ask-row">
+<p class="ask-tag">Fill in the row</p>
+<p class="ask-lead">Before you look at the grid, build a row of it yourself. Pick a shock type and mark each variable as raised, unchanged or lowered, reasoning from the equations above.</p>
+<div class="ask-shock" data-name="Cardiac (LV)">
+<p class="ask-shockname">Cardiac (LV)</p>
+<ul>
+<li data-var="MAP" data-ans="dn"><b>MAP &darr;</b> <span>MAP &minus; P<sub>crit</sub> = SVR &times; CO. The rise in SVR does not make up for the fall in flow.</span></li>
+<li data-var="CO" data-ans="dn"><b>CO &darr;</b> <span>The left ventricle is the problem. Its cardiac function curve moves down, so the crossing sits at a lower flow.</span></li>
+<li data-var="RAP" data-ans="up"><b>RAP &uarr;</b> <span>A lower cardiac function curve crosses the venous return curve further to the right, at a higher RAP.</span></li>
+<li data-var="PAPm" data-ans="eq up"><b>PAPm &harr;/&uarr;</b> <span>Mean PAP &minus; LAP = PVR &times; CO. A higher LAP pushes mean PAP up from behind while a lower CO narrows the gradient, so it can be normal or raised.</span></li>
+<li data-var="LAP" data-ans="up"><b>LAP &uarr;</b> <span>Blood that the left ventricle cannot eject backs up into the left atrium.</span></li>
+<li data-var="SVR" data-ans="up"><b>SVR &uarr;</b> <span>Sympathetic vasoconstriction defends the arterial pressure as flow falls.</span></li>
+</ul>
+</div>
+<div class="ask-shock" data-name="Obstructive (RV)" data-first>
+<p class="ask-shockname">Obstructive (RV)</p>
+<ul>
+<li data-var="MAP" data-ans="dn"><b>MAP &darr;</b> <span>MAP &minus; P<sub>crit</sub> = SVR &times; CO. The rise in SVR does not make up for the fall in flow.</span></li>
+<li data-var="CO" data-ans="dn"><b>CO &darr;</b> <span>The right ventricle cannot move a normal flow across the pulmonary circuit, and because the loop is closed the left ventricle can only eject what reaches it.</span></li>
+<li data-var="RAP" data-ans="up"><b>RAP &uarr;</b> <span>Blood backs up behind the struggling right ventricle. On the curves, a lower cardiac function curve crosses the venous return curve at a higher RAP.</span></li>
+<li data-var="PAPm" data-ans="up"><b>PAPm &uarr;</b> <span>Mean PAP &minus; LAP = PVR &times; CO. Pulmonary vascular resistance has risen by more than flow has fallen.</span></li>
+<li data-var="LAP" data-ans="eq"><b>LAP &harr;</b> <span>The problem sits upstream of the left atrium, so nothing backs up into it.</span></li>
+<li data-var="SVR" data-ans="up"><b>SVR &uarr;</b> <span>Sympathetic vasoconstriction defends the arterial pressure as flow falls.</span></li>
+</ul>
+</div>
+<div class="ask-shock" data-name="Distributive">
+<p class="ask-shockname">Distributive</p>
+<ul>
+<li data-var="MAP" data-ans="dn"><b>MAP &darr;</b> <span>MAP &minus; P<sub>crit</sub> = SVR &times; CO. SVR has fallen by more than flow can rise.</span></li>
+<li data-var="CO" data-ans="eq up"><b>CO &harr;/&uarr;</b> <span>Venous resistance falls and the catecholamine response lifts the cardiac function curve, so flow is preserved or high even though P<sub>ms</sub> has fallen.</span></li>
+<li data-var="RAP" data-ans="dn"><b>RAP &darr;</b> <span>Venodilation turns stressed volume into unstressed volume, P<sub>ms</sub> falls, and the crossing moves to a lower RAP.</span></li>
+<li data-var="PAPm" data-ans="eq"><b>PAPm &harr;</b> <span>Neither the pulmonary resistance nor the left heart is the primary problem, so the grid records no characteristic change.</span></li>
+<li data-var="LAP" data-ans="eq"><b>LAP &harr;</b> <span>The left ventricle is not failing, so nothing backs up into the left atrium.</span></li>
+<li data-var="SVR" data-ans="dn"><b>SVR &darr;</b> <span>Arteriolar vasodilation is the defining lesion.</span></li>
+</ul>
+</div>
+<div class="ask-shock" data-name="Hypovolemic">
+<p class="ask-shockname">Hypovolemic</p>
+<ul>
+<li data-var="MAP" data-ans="dn"><b>MAP &darr;</b> <span>MAP &minus; P<sub>crit</sub> = SVR &times; CO. The rise in SVR does not make up for the fall in flow.</span></li>
+<li data-var="CO" data-ans="dn"><b>CO &darr;</b> <span>Less volume means a lower P<sub>ms</sub>. The venous return curve slides left and the crossing sits at a lower flow.</span></li>
+<li data-var="RAP" data-ans="dn"><b>RAP &darr;</b> <span>The same leftward slide puts the crossing at a lower RAP.</span></li>
+<li data-var="PAPm" data-ans="eq"><b>PAPm &harr;</b> <span>Neither the pulmonary resistance nor the left heart is the primary problem, so the grid records no characteristic change.</span></li>
+<li data-var="LAP" data-ans="eq"><b>LAP &harr;</b> <span>The left ventricle is not failing, so nothing backs up into the left atrium.</span></li>
+<li data-var="SVR" data-ans="up"><b>SVR &uarr;</b> <span>Sympathetic vasoconstriction defends the arterial pressure as flow falls.</span></li>
+</ul>
+</div>
+</div>
+
 <table class="grid"><tr><th>Shock type</th><th class="v-map">MAP</th><th class="v-co">CO</th><th class="v-rap">RAP</th><th class="v-papm">PAPm</th><th class="v-lap">LAP</th><th class="v-svr">SVR</th></tr><tr><td class="rh">Cardiac (LV)</td><td class="dn">&darr;</td><td class="dn">&darr;</td><td class="up">&uarr;</td><td class="eqm">&harr;/&uarr;</td><td class="up">&uarr;</td><td class="up">&uarr;</td></tr><tr><td class="rh">Obstructive (RV)</td><td class="dn">&darr;</td><td class="dn">&darr;</td><td class="up">&uarr;</td><td class="up">&uarr;</td><td class="eqm">&harr;</td><td class="up">&uarr;</td></tr><tr><td class="rh">Distributive</td><td class="dn">&darr;</td><td class="eqm">&harr;/&uarr;</td><td class="dn">&darr;</td><td class="eqm">&harr;</td><td class="eqm">&harr;</td><td class="dn">&darr;</td></tr><tr><td class="rh">Hypovolemic</td><td class="dn">&darr;</td><td class="dn">&darr;</td><td class="dn">&darr;</td><td class="eqm">&harr;</td><td class="eqm">&harr;</td><td class="up">&uarr;</td></tr></table>
 <p>Take the septic patient as a worked example. Sepsis dilates venules and shifts stressed volume back to unstressed. This causes the venous-return curve to slide left (since P<sub>ms</sub> falls). Further, vasodilation causes the venous resistance to fall. This causes an increase in the slope of the venous return curve. The ensuing catecholamine response lifts the cardiac-function curve.</p>
 
@@ -35,4 +122,4 @@
 <li>Jacob R, Dierberger B, Kissling G. Functional significance of the Frank-Starling mechanism under physiological and pathophysiological conditions. Eur Heart J. 1992;13 Suppl E:7-14. <a href="https://doi.org/10.1093/eurheartj/13.suppl_e.7">doi:10.1093/eurheartj/13.suppl_e.7</a>.</li>
 <li>Schipke JD, Heusch G, Sanii AP, Gams E, Winter J. Static filling pressure in patients during induced ventricular fibrillation. Am J Physiol Heart Circ Physiol. 2003;285(6):H2510-5. <a href="https://doi.org/10.1152/ajpheart.00604.2003">doi:10.1152/ajpheart.00604.2003</a>.</li>
 <li>Rola P, Kattan E, Siuba MT, et al. Point of View: A Holistic Four-Interface Conceptual Model for Personalizing Shock Resuscitation. J Pers Med. 2025;15(5):207. <a href="https://doi.org/10.3390/jpm15050207">doi:10.3390/jpm15050207</a>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12113614/">Free full text</a>.</li>
-</ol></div></div></main><footer class="site">HemoSim &middot; for education only &middot; not medical advice &middot; <a href="disclaimer.html">Disclaimer</a></footer><script src="site.js" defer></script></body></html>
+</ol></div></div></main><footer class="site">HemoSim &middot; for education only &middot; not medical advice &middot; <a href="disclaimer.html">Disclaimer</a></footer><script src="site.js" defer></script><script src="questions.js" defer></script></body></html>
