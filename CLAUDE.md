@@ -76,6 +76,19 @@ where the sourcing rules in the content repo's file 02 apply. The `.attrib` rule
 is left in style.css unused rather than deleted, so an old page pasted in does
 not render unstyled.
 
+## What is published and what is held back
+
+As of 2026-12-23 only the Novice pathway is on `main`, and so on the site. The
+Core pages (i1 to i17) live on the `core-draft` branch and are edited there. They
+return to `main` only when Neal releases them. On `main`, the Core and Expert
+cards and every "Module C" cross-reference in a Novice page point to
+`construction.html`. When a Core page is released, repoint its cross-references.
+Never run `git rm i*.html`: the pattern also matches `index.html`.
+
+Every page carries a Feedback link in the header (`a.fb`, to `feedback.html`).
+New pages must include it. `team.html` is linked from the home page only, at
+Neal's request.
+
 ## Working agreement
 
 Commit in small, described increments. Before any change that touches more than

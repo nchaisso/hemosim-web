@@ -27,7 +27,7 @@ still hold a correct model of the circulation.
 | Tier | Pages | Purpose |
 | --- | --- | --- |
 | **Novice** | `n1.html` to `n8.html`, plus `n7-t1.html` to `n7-t4.html` | A systematic bedside approach to the patient in shock. |
-| **Core** | `i1.html` to `i17.html` | The physiology behind the bedside approach, in depth. |
+| **Core** | `i1.html` to `i17.html`, on the `core-draft` branch | The physiology behind the bedside approach, in depth. Still in review and not yet published on the site. |
 | **Expert** | not yet built | Edge cases, controversies, and the primary literature. |
 
 A note on file names: the Core tier was originally called "Informed," which is
@@ -90,7 +90,8 @@ repository and open `index.html` in any browser.
 | Path | Contents |
 | --- | --- |
 | `index.html` | Landing page and level selector |
-| `n*.html`, `i*.html` | The module pages |
+| `n*.html` | The published module pages. The Core drafts (`i*.html`) are kept on the `core-draft` branch until they are released. |
+| `team.html`, `feedback.html`, `construction.html` | The authors, the feedback page, and the notice shown for pathways that are not yet released |
 | `style.css` | The single shared stylesheet |
 | `bannerA.svg`, `bannerB.svg`, `banner-preview.html` | Banner artwork and a page for comparing the two |
 | `img/` | Figures used by the pages |
@@ -111,8 +112,9 @@ assistant. It is left in the repository for transparency about the process.
 
 ## Feedback
 
-Corrections and criticism are welcome. Please open an issue on this repository
-and name the page and the passage in question.
+Corrections and criticism are welcome. Use the Feedback link at the top of any
+page of the site, or open an issue on this repository, and name the page and the
+passage in question.
 
 ## Copyright
 

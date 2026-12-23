@@ -140,3 +140,13 @@ main li{margin-bottom:5px}
 footer.site{margin:40px 0 60px;color:#9aa0a7;font-size:12.5px;text-align:center}
 .ribbon{position:fixed;bottom:14px;right:14px;background:var(--red);color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:6px 12px;border-radius:20px;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 @media(max-width:640px){.cards,.bus{grid-template-columns:1fr}}
+/* site-wide header link, home page links, team page */
+.brand{margin-right:auto}
+.top .fb{color:#fff;font-size:13.5px;font-weight:600;margin-left:14px;padding:5px 12px;border:1px solid rgba(255,255,255,.45);border-radius:20px;white-space:nowrap}
+.top .fb:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.homelinks{margin:0 0 26px;font-size:15px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:26px 0}
+.member{margin:0;text-align:center}
+.member img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+.member figcaption{margin-top:10px;font-weight:600;color:var(--navy)}
+@media(max-width:640px){.team{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}.brand span{display:none}}
