@@ -216,3 +216,89 @@ main.home .teamband h2{color:#fff;border-left-color:#ff8a7a;font-size:26px}
 @media(max-width:640px){.steps2,.modgrid{grid-template-columns:1fr}.teamband .wrap,.fbcta{flex-direction:column;align-items:flex-start}.tb-photos img{width:92px;height:92px}}
 iframe.tally{display:block;border:0;margin:10px 0 0}
 .formnote{font-size:13.5px;color:var(--muted)}
+/* Interactive questions (prototype in N5, 2026-12-23). The markup and the three
+   formats are described at the top of questions.js. The container is .ask and
+   not .q, because .bridge .q is already taken. Until the script adds .ask-on,
+   and if it never runs, every option and explanation shows as plain text.
+   A wrong choice is amber, never red: these teach, they do not grade. */
+.ask{background:#f3f6fa;border:1px solid #d5deea;border-left:5px solid var(--navy);border-radius:8px;padding:16px 18px 14px;margin:22px 0}
+.ask [hidden]{display:none!important}
+.ask-tag{font-size:12px;font-weight:700;color:var(--navy2);text-transform:uppercase;letter-spacing:1px;margin:0 0 6px}
+.ask-stem{font-weight:600;margin:0 0 12px}
+.ask-lead{margin:0 0 12px}
+.ask-live{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main .ask .ask-opts,main .ask ul{list-style:none;margin:0;padding:0}
+.ask-opts li{margin:0 0 8px}
+.ask-opt{display:block;font-weight:600}
+.ask-fb{display:block;font-size:15px;color:#33383e;margin:6px 2px 4px 14px}
+.ask-btn{display:block;width:100%;text-align:left;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);background:#fff;border:1px solid #cdd6e2;border-radius:8px;padding:10px 14px;cursor:pointer}
+.ask-btn:hover{border-color:var(--navy2)}
+.ask-btn:focus-visible,.ask-go:focus-visible,.ask-link:focus-visible,.ask-tab:focus-visible{outline:2px solid var(--navy2);outline-offset:2px}
+.ask-opts li.is-right .ask-btn{border-color:var(--insight);background:#eef6f5;box-shadow:inset 4px 0 0 var(--insight)}
+.ask-opts li.is-wrong .ask-btn{border-color:#c9862b;background:#fdf6ea;box-shadow:inset 4px 0 0 #c9862b}
+.ask-verdict.ok{color:var(--insight)}
+.ask-verdict.no{color:#8a560f}
+.ask-go{font:inherit;font-size:14.5px;font-weight:600;color:#fff;background:var(--navy);border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+.ask-go:hover{background:var(--navy2)}
+.ask-link{font:inherit;font-size:14px;color:var(--navy2);background:none;border:0;padding:6px 4px;text-decoration:underline;cursor:pointer}
+.ask-acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:12px}
+.ask-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.ask-tab{font:inherit;font-size:13.5px;color:var(--navy);background:#fff;border:1px solid #cdd6e2;border-radius:20px;padding:5px 12px;cursor:pointer}
+.ask-tab:hover{border-color:var(--navy2)}
+.ask-tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:600}
+.ask-seg{display:flex;background:#fff;border:1px solid #cdd6e2;border-radius:8px;overflow:hidden}
+.ask-seg label{flex:1;position:relative;cursor:pointer}
+.ask-seg input{position:absolute;top:0;left:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ask-seg input:disabled{cursor:default}
+.ask-seg span{display:block;text-align:center;font-size:13.5px;line-height:1.3;padding:8px 4px;border-left:1px solid #cdd6e2}
+.ask-seg label:first-child span{border-left:0}
+.ask-seg label:hover span{background:#eef2f7}
+.ask-seg input:checked+span{background:var(--navy);color:#fff;font-weight:600}
+.ask-seg input:focus-visible+span{outline:2px solid var(--navy2);outline-offset:-3px}
+.ask-seg label.is-miss input+span{background:#fdf6ea;color:#8a560f;font-weight:600;text-decoration:line-through}
+.ask-seg label.is-key input+span{background:var(--insight);color:#fff;font-weight:600}
+.ask-seg-arrows span{font-size:17px;font-weight:700;padding:5px 4px}
+.ask-note{font-size:14.5px;color:#33383e;margin:6px 0 0}
+.ask-sum{background:#fff;border:1px solid #d5deea;border-radius:8px;padding:10px 14px;margin:14px 0 0;font-size:15.5px}
+/* Move the curves */
+.ask-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+.ask-graph{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
+.ask-graph .ax{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.ask-graph .vr{fill:none;stroke:#1c8fd6;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.ask-graph .cf{fill:none;stroke:#b0124f;stroke-width:4;stroke-linecap:round}
+.ask-graph .ghost{stroke-width:2.5;stroke-dasharray:6 7;opacity:.4}
+.ask-graph .op{fill:#b0124f;stroke:#fff;stroke-width:2}
+.ask-graph .op.ghost{fill:#fff;stroke:#b0124f;stroke-dasharray:none;opacity:.6}
+.ask-graph .guide{stroke:var(--ink);stroke-width:1;stroke-dasharray:4 4;opacity:.55}
+.ask-graph text{font-size:18px;font-weight:600;fill:var(--ink)}
+.ask-graph text.zero{font-size:14px;font-weight:400;fill:var(--muted)}
+.ask-legend{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:12.5px;color:var(--muted);margin:8px 0 0}
+.ask-legend span{white-space:nowrap}
+.ask-legend i{display:inline-block;width:18px;height:0;border-top:4px solid;vertical-align:middle;margin-right:5px}
+.ask-legend .k-vr{border-color:#1c8fd6}
+.ask-legend .k-cf{border-color:#b0124f}
+.ask-legend .k-op{width:10px;height:10px;border:0;border-radius:50%;background:#b0124f}
+.ask-legend .k-gh{border-top:2px dashed #8a8f96}
+.ask-readout{font-size:15px;margin:8px 0 0}
+.ask-group{margin:0 0 14px}
+.ask-groupname{font-size:13.5px;font-weight:700;color:var(--navy);margin:0 0 5px}
+.ask-groupname::before{content:"";display:inline-block;width:14px;border-top:4px solid #1c8fd6;vertical-align:middle;margin-right:7px}
+.ask-group-cf .ask-groupname::before{border-top-color:#b0124f}
+/* Fill in the row. Variable names keep Neal's colours from the grid: text in the -ink form, rule in the raw fill. */
+.ask-cell{display:grid;grid-template-columns:62px 138px minmax(0,1fr);gap:4px 14px;align-items:center;padding:8px 0;border-top:1px solid #dde4ee}
+.ask-cell:first-child{border-top:0;padding-top:2px}
+.ask-cell .ask-note{margin:0}
+.ask-var{justify-self:start;font-size:15px;font-weight:700;line-height:1.3;border-bottom:3px solid}
+.ask-var.v-map{color:var(--v-map-ink);border-bottom-color:var(--v-map)}
+.ask-var.v-co{color:var(--v-co-ink);border-bottom-color:var(--v-co)}
+.ask-var.v-rap{color:var(--v-rap-ink);border-bottom-color:var(--v-rap)}
+.ask-var.v-papm{color:var(--v-papm-ink);border-bottom-color:var(--v-papm)}
+.ask-var.v-lap{color:var(--v-lap-ink);border-bottom-color:var(--v-lap)}
+.ask-var.v-svr{color:var(--v-svr-ink);border-bottom-color:var(--v-svr)}
+/* Plain-text form, shown only while the script has not run */
+.ask-scn,.ask-shock{margin:0 0 12px}
+.ask-scn .ask-fb,.ask-scn .ask-sumtext{margin:0 0 6px}
+.ask-shockname{font-weight:700;color:var(--navy);margin:0 0 4px}
+.ask-shock li{font-size:15px;margin:0 0 4px}
+.ask-on .ask-scn,.ask-on .ask-shock{display:none}
+@media(max-width:640px){.ask{padding:14px 14px 12px}.ask-body{grid-template-columns:1fr}.ask-cell{grid-template-columns:62px minmax(0,1fr)}.ask-cell .ask-note{grid-column:1/-1}}
