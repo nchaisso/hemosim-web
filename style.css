@@ -190,6 +190,7 @@ a.lvl:hover{text-decoration:none;transform:translateY(-3px);box-shadow:0 10px 24
 .steps2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
 .s3{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:10px;padding:18px 18px 6px;position:relative;overflow:hidden}
 .s3 p{font-size:15px;color:#33383e}
+.s3 p.tilenote{font-size:13px;color:var(--muted)}
 .goal{background:#eef2f7;border-left:4px solid var(--navy);border-radius:10px;padding:18px 20px 6px;margin-top:16px}
 .goal p:not(.eyebrow){font-size:16.5px;color:#22303f}
 .modgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}

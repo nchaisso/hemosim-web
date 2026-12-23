@@ -52,8 +52,10 @@ problem, force a prediction, then test it. Do not lead with the answer.
 
 That rubric and the ACT method belong to the Novice pathway. Do not present either
 as how the whole site works, on the home page or in any other site-wide copy (Neal,
-2026-12-23). The site-wide message is: read the modules in order because each
-builds on the last, Core builds on Novice, and the goal is that every critical
+2026-12-23). The site-wide message is: the modules are built to be read in order because each
+builds on the last, but not strictly like a book (a reader may follow a link from
+a Novice module into the Core module that goes deeper, then return, and should
+not simply skip around), Core builds on Novice, and the goal is that every critical
 care, pulmonary and critical care, and cardiology physician understands the
 concepts in both pathways by the end of fellowship, since they are the
 fundamental heart-lung physiology of those specialties.
