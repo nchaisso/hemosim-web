@@ -212,3 +212,5 @@ main.home .teamband h2{color:#fff;border-left-color:#ff8a7a;font-size:26px}
 .fbcta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:18px 20px}
 .fbcta p{margin:0;font-size:15px;color:#33383e}
 @media(max-width:640px){.steps3,.modgrid{grid-template-columns:1fr}.teamband .wrap,.fbcta{flex-direction:column;align-items:flex-start}.tb-photos img{width:92px;height:92px}}
+iframe.tally{display:block;border:0;margin:10px 0 0}
+.formnote{font-size:13.5px;color:var(--muted)}
