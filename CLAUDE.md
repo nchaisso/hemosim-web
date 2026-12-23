@@ -20,7 +20,9 @@ Neal on 2026-09-12.
 ## This repo is public and it is the live prototype
 
 Public on GitHub since 2026-09-21, and served by GitHub Pages from the root of
-`main` at https://nchaisso.github.io/hemosim-web/. Every push to `main` is
+`main` at https://hemosim.org/ since 2026-12-23 (the `CNAME` file sets this, and the
+old address https://nchaisso.github.io/hemosim-web/ forwards there). DNS for the
+domain is managed in Neal's Wix account until the registration is transferred. Every push to `main` is
 visible to anyone at once and republishes the site within about a minute. Treat
 a push as publication. `README.md` is written for an outside reader who knows
 nothing about the project: it does not name the four source authorities, does

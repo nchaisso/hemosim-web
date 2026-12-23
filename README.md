@@ -77,7 +77,7 @@ pilot exists to collect.
 
 ## Viewing the site
 
-**Read it here: https://nchaisso.github.io/hemosim-web/**
+**Read it here: https://hemosim.org/**
 
 Choose a level on the landing page and read the modules in order.
 
