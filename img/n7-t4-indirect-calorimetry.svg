@@ -1,39 +1,560 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 384" width="700" height="384" role="img" aria-labelledby="t d">
-  <title id="t">Measuring oxygen consumption at the bedside by indirect calorimetry</title>
-  <desc id="d">A schematic of a ventilated patient in bed. The ventilator delivers gas through an inspiratory limb and receives it back through an expiratory limb. A metabolic cart sits in the circuit: a flow sensor and gas analysers measure inspired and expired oxygen and carbon dioxide breath by breath, and a display reports oxygen consumption, carbon dioxide production and the respiratory quotient. Notes list the conditions the measurement needs: a steady state of twenty to thirty minutes, no circuit leaks, an inspired oxygen fraction below about 0.6, and a calibrated analyser.</desc>
-  <!-- Drawn for the Topic 4 section on why direct Fick is the reference standard and why most bedside cardiac outputs skip it. -->
-  <rect width="700" height="384" fill="#ffffff"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#1a1d21">
-    <rect x="60.0" y="190.0" width="250.0" height="40.0" fill="#eef2f7" stroke="#5a626b" rx="4"/>
-    <circle cx="95" cy="178" r="16" fill="#f3d9d6" stroke="#5a626b" stroke-width="1.5"/>
-    <path d="M112 186 C 150 176, 220 178, 300 186 L 300 196 L 112 196 Z" fill="#f3d9d6" stroke="#5a626b" stroke-width="1.5"/>
-    <text x="185.0" y="250.0" font-size="11" fill="#5a626b" text-anchor="middle" font-weight="normal">patient, sedated and ventilated, at rest</text>
-    <rect x="400.0" y="150.0" width="110.0" height="80.0" fill="#ffffff" stroke="#1f3a5f" rx="6"/>
-    <text x="455.0" y="175.0" font-size="12" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Ventilator</text>
-    <text x="455.0" y="195.0" font-size="11" fill="#5a626b" text-anchor="middle" font-weight="normal">FiO2 0.40</text>
-    <text x="455.0" y="212.0" font-size="11" fill="#5a626b" text-anchor="middle" font-weight="normal">no leaks</text>
-    <path d="M400 170 L 360 170 L 360 150 L 120 150 L 120 168" fill="none" stroke="#1f3a5f" stroke-width="3"/>
-    <path d="M108 168 L 108 120 L 250 120" fill="none" stroke="#c0392b" stroke-width="3"/>
-    <text x="240.0" y="164.0" font-size="10.5" fill="#1f3a5f" text-anchor="middle" font-weight="normal">inspiratory limb</text>
-    <text x="180.0" y="113.0" font-size="10.5" fill="#c0392b" text-anchor="middle" font-weight="normal">expiratory limb</text>
-    <rect x="250.0" y="90.0" width="120.0" height="60.0" fill="#ffffff" stroke="#16706B" rx="6"/>
-    <text x="310.0" y="110.0" font-size="12" fill="#16706B" text-anchor="middle" font-weight="bold">Metabolic cart</text>
-    <text x="310.0" y="126.0" font-size="10.5" fill="#5a626b" text-anchor="middle" font-weight="normal">flow sensor</text>
-    <text x="310.0" y="140.0" font-size="10.5" fill="#5a626b" text-anchor="middle" font-weight="normal">O2 and CO2 analysers</text>
-    <path d="M370 120 L 420 120 L 420 150" fill="none" stroke="#c0392b" stroke-width="3"/>
-    <rect x="540.0" y="70.0" width="130.0" height="100.0" fill="#1a1d21" stroke="#1a1d21" rx="6"/>
-    <text x="552.0" y="94.0" font-size="11.5" fill="#9be7c4" text-anchor="start" font-weight="bold">VO2   245 mL/min</text>
-    <text x="552.0" y="114.0" font-size="11.5" fill="#9be7c4" text-anchor="start" font-weight="bold">VCO2  201 mL/min</text>
-    <text x="552.0" y="134.0" font-size="11.5" fill="#9be7c4" text-anchor="start" font-weight="bold">RQ    0.82</text>
-    <text x="552.0" y="154.0" font-size="11.5" fill="#ffd27a" text-anchor="start" font-weight="bold">steady state 24 min</text>
-    <path d="M370 100 L 540 100" fill="none" stroke="#16706B" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <text x="60.0" y="40.0" font-size="12" fill="#1f3a5f" text-anchor="start" font-weight="bold">VO2 = inspired oxygen per minute minus expired oxygen per minute, measured breath by breath at the airway</text>
-    <text x="60.0" y="58.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">Cardiac output by direct Fick then follows from VO2 divided by the arteriovenous oxygen content difference.</text>
-    <text x="60.0" y="282.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">Requirements: 15 to 30 minutes at a steady state with no change in ventilation or agitation, a leak-free</text>
-    <text x="60.0" y="297.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">circuit (cuff, chest tubes, bronchopleural fistula), an FiO2 below about 0.6 so the small</text>
-    <text x="60.0" y="312.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">inspired-to-expired oxygen difference is measurable, a warmed-up and calibrated analyser, and a trained</text>
-    <text x="60.0" y="327.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">operator.</text>
-    <text x="60.0" y="345.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">That cost, in time and equipment, is why most bedside Fick outputs estimate VO2 instead of measuring it,</text>
-    <text x="60.0" y="360.0" font-size="11.5" fill="#4a5568" text-anchor="start" font-weight="normal">and why the estimate is the weak link.</text>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 520"
+     width="1000"
+     height="520">
+
+  <defs>
+    <marker id="blueArrow"
+            markerWidth="9" markerHeight="9"
+            refX="8" refY="4.5"
+            orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#2b6cb0"/>
+    </marker>
+
+    <marker id="redArrow"
+            markerWidth="9" markerHeight="9"
+            refX="8" refY="4.5"
+            orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="520" fill="#ffffff"/>
+
+  <g font-family="Arial, Helvetica, sans-serif"
+     font-size="18"
+     fill="#1f3a5f"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Bed frame -->
+
+    <path d="M102 217 L374 407 H689"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="7"/>
+
+    <path d="M159 261 V472
+             M412 407 V472
+             M643 407 V472"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="7"/>
+
+    <path d="M132 472 H186
+             M386 472 H439
+             M616 472 H670"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="7"/>
+
+    <path d="M159 435 H643"
+          fill="none"
+          stroke="#a4adb5"
+          stroke-width="5"/>
+
+    <!-- Mattress: approximately 35 degrees -->
+
+    <path d="M100 185
+             Q106 175 118 182
+             L385 369
+             H678
+             Q692 369 692 382
+             V395
+             Q692 403 680 403
+             H374
+             L107 217
+             Q92 207 100 185 Z"
+          fill="#e1e9ee"
+          stroke="#8796a3"
+          stroke-width="2"/>
+
+    <path d="M106 205 L378 395 H683"
+          fill="none"
+          stroke="#b4c0ca"
+          stroke-width="1.5"/>
+
+    <!-- Pillow -->
+
+    <path d="M130 177
+             Q139 163 156 166
+             L230 213
+             Q244 223 237 238
+             L226 254
+             Q220 263 207 255
+             L134 205
+             Q121 196 130 177 Z"
+          fill="#f2f6f8"
+          stroke="#a6b4bf"
+          stroke-width="1.8"/>
+
+    <!-- Patient torso and hospital gown -->
+
+    <path d="M216 214
+             Q240 215 259 232
+             Q290 250 316 279
+             Q347 308 394 328
+             Q425 341 446 362
+             L424 371
+             H384
+             L275 295
+             Q244 272 225 247
+             Q215 233 216 214 Z"
+          fill="#b9cdd8"
+          stroke="#748c9b"
+          stroke-width="2"/>
+
+    <!-- Neck -->
+
+    <path d="M211 194
+             Q222 200 244 204
+             Q242 218 253 231
+             L235 244
+             Q218 232 205 218 Z"
+          fill="#eac1a5"
+          stroke="#a77f6b"
+          stroke-width="1.8"/>
+
+    <!-- Adult head in right-facing profile -->
+
+    <path d="M176 189
+             Q166 173 172 152
+             Q179 131 197 122
+             Q216 113 236 121
+             Q251 127 259 139
+             Q264 146 267 154
+             L279 163
+             Q283 166 278 169
+             L270 172
+             Q270 176 275 179
+             Q278 181 273 184
+             Q277 188 273 191
+             Q272 204 264 208
+             Q255 212 243 207
+             Q230 204 218 211
+             Q207 215 195 206
+             Q182 200 176 189 Z"
+          fill="#edc8ae"
+          stroke="#a77f6b"
+          stroke-width="1.8"/>
+
+    <!-- Hair -->
+
+    <path d="M177 190
+             Q164 172 172 151
+             Q179 130 197 121
+             Q216 113 236 121
+             Q248 126 253 135
+             Q235 129 218 137
+             Q205 143 204 159
+             Q196 165 196 180
+             L195 199
+             Q184 197 177 190 Z"
+          fill="#8d827b"
+          stroke="#776e67"
+          stroke-width="1.3"/>
+
+    <!-- Ear -->
+
+    <path d="M212 166
+             Q202 162 200 174
+             Q200 184 209 187
+             Q218 187 218 175
+             Q218 168 212 166 Z"
+          fill="#edc8ae"
+          stroke="#a77f6b"
+          stroke-width="1.3"/>
+
+    <path d="M210 171 Q205 172 207 180"
+          fill="none"
+          stroke="#a77f6b"
+          stroke-width="1.2"/>
+
+    <!-- Open eye and eyebrow -->
+
+    <path d="M245 146 Q252 142 260 146"
+          fill="none"
+          stroke="#827268"
+          stroke-width="1.6"/>
+
+    <path d="M245 153 Q252 149 260 153
+             Q253 157 245 153 Z"
+          fill="#ffffff"
+          stroke="#8c7568"
+          stroke-width="1.1"/>
+
+    <circle cx="256" cy="153" r="2.2" fill="#45535a"/>
+
+    <!-- Nose and lips -->
+
+    <path d="M271 168 Q274 169 276 167"
+          fill="none"
+          stroke="#a77f6b"
+          stroke-width="1.2"/>
+
+    <path d="M266 182 Q270 180 275 181"
+          fill="none"
+          stroke="#a77670"
+          stroke-width="1.8"/>
+
+    <!-- Gown neckline and sleeve -->
+
+    <path d="M235 239 Q254 247 263 237
+             M249 249 Q270 251 281 269
+             L264 282"
+          fill="none"
+          stroke="#748c9b"
+          stroke-width="1.6"/>
+
+    <!-- Resting arm -->
+
+    <path d="M269 267
+             Q281 267 290 281
+             L315 307
+             Q324 315 339 319
+             L391 332
+             Q403 331 414 337
+             L430 344
+             Q435 349 428 351
+             L409 349
+             Q397 351 386 346
+             L329 336
+             Q314 332 302 323
+             L275 297
+             Q265 285 264 278 Z"
+          fill="#edc8ae"
+          stroke="#a77f6b"
+          stroke-width="1.8"/>
+
+    <path d="M408 341 L426 347
+             M405 345 L419 350"
+          fill="none"
+          stroke="#ba917a"
+          stroke-width="1.1"/>
+
+    <!-- Sheet covering lower torso and legs -->
+
+    <path d="M394 350
+             Q423 333 455 334
+             Q476 334 492 330
+             Q510 326 529 336
+             Q555 350 592 353
+             L635 353
+             Q659 351 676 368
+             L676 383
+             H383
+             Q374 378 383 366 Z"
+          fill="#d9e4eb"
+          stroke="#8fa1ad"
+          stroke-width="1.8"/>
+
+    <path d="M401 352 Q435 347 462 351
+             M491 343 Q513 344 533 354
+             M424 371 Q510 365 592 371
+             M642 360 Q657 364 665 374"
+          fill="none"
+          stroke="#b2c2cd"
+          stroke-width="1.5"/>
+
+    <!-- Nose clip -->
+
+    <path d="M266 150
+             Q278 141 282 152
+             L281 159"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="3"/>
+
+    <rect x="263" y="149"
+          width="8" height="11"
+          rx="3"
+          transform="rotate(-20 267 154)"
+          fill="#b8cbd1"
+          stroke="#5a626b"
+          stroke-width="1.3"/>
+
+    <rect x="276" y="153"
+          width="8" height="10"
+          rx="3"
+          transform="rotate(15 280 158)"
+          fill="#b8cbd1"
+          stroke="#5a626b"
+          stroke-width="1.3"/>
+
+    <!-- Mouthpiece held between lips -->
+
+    <path d="M274 177
+             H289
+             L300 173
+             H331
+             V191
+             H300
+             L289 187
+             H274 Z"
+          fill="#e0edf0"
+          stroke="#5a626b"
+          stroke-width="1.7"/>
+
+    <rect x="291" y="171"
+          width="6" height="22"
+          rx="2"
+          fill="#c2d5db"
+          stroke="#5a626b"
+          stroke-width="1.4"/>
+
+    <!-- Direct connection to flow sensor -->
+
+    <rect x="330" y="175"
+          width="23" height="14"
+          rx="2"
+          fill="#f0f5f6"
+          stroke="#5a626b"
+          stroke-width="1.6"/>
+
+    <!-- Inline bidirectional flow sensor -->
+
+    <rect x="351" y="166"
+          width="62" height="32"
+          rx="6"
+          fill="#d7e5e7"
+          stroke="#5a626b"
+          stroke-width="1.8"/>
+
+    <rect x="359" y="172"
+          width="46" height="20"
+          rx="3"
+          fill="#f4f8f9"
+          stroke="#80969d"
+          stroke-width="1.2"/>
+
+    <path d="M370 175 V189
+             M378 175 V189
+             M386 175 V189
+             M394 175 V189"
+          fill="none"
+          stroke="#a9bfc4"
+          stroke-width="1.2"/>
+
+    <!-- Short tube with visibly open room-air end -->
+
+    <path d="M413 173
+             H458
+             V191
+             H413 Z"
+          fill="#edf4f6"
+          stroke="#5a626b"
+          stroke-width="1.7"/>
+
+    <ellipse cx="458" cy="182"
+             rx="4.5" ry="9"
+             fill="#ffffff"
+             stroke="#5a626b"
+             stroke-width="1.7"/>
+
+    <!-- Inspired airflow toward patient -->
+
+    <g transform="translate(45 0)"><text x="600" y="91"
+          text-anchor="middle"
+          fill="#2b6cb0">
+      Inspired: room air, O<tspan
+      dy="5" font-size="13">2</tspan><tspan
+      dy="-5" font-size="18"> 21%</tspan>
+    </text>
+
+    <path d="M724 108 H479"
+          fill="none"
+          stroke="#2b6cb0"
+          stroke-width="2.7"
+          marker-end="url(#blueArrow)"/>
+
+    <!-- Expired airflow away from patient -->
+
+    <text x="600" y="145"
+          text-anchor="middle"
+          fill="#c0392b">
+      Expired: O<tspan
+      dy="5" font-size="13">2</tspan><tspan
+      dy="-5" font-size="18"> about 17%, CO</tspan><tspan
+      dy="5" font-size="13">2</tspan><tspan
+      dy="-5" font-size="18"> about 4%</tspan>
+    </text>
+
+    <path d="M479 162 H724"
+          fill="none"
+          stroke="#c0392b"
+          stroke-width="2.7"
+          marker-end="url(#redArrow)"/></g>
+
+    <!-- Gas sampling connection -->
+
+    <rect x="370" y="196"
+          width="10" height="10"
+          rx="2"
+          fill="#c5d6dc"
+          stroke="#5a626b"
+          stroke-width="1.3"/>
+
+    <path d="M375 206
+             V218
+             Q375 233 394 233
+             H610
+             Q665 233 707 263
+             L768 304"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="2.2"/>
+
+    <!-- Electrical connection and sensor cable -->
+
+    <rect x="393" y="196"
+          width="10" height="10"
+          rx="2"
+          fill="#929da5"
+          stroke="#5a626b"
+          stroke-width="1.3"/>
+
+    <path d="M398 206
+             V244
+             Q398 259 416 259
+             H605
+             Q659 259 704 290
+             L768 333"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="3.2"/>
+
+    <!-- Metabolic cart housing -->
+
+    <rect x="768" y="276"
+          width="194" height="174"
+          rx="10"
+          fill="#edf4f3"
+          stroke="#16706B"
+          stroke-width="3"/>
+
+    <!-- Cart input ports -->
+
+    <circle cx="768" cy="304"
+            r="5"
+            fill="#d3e0e0"
+            stroke="#16706B"
+            stroke-width="1.7"/>
+
+    <circle cx="768" cy="333"
+            r="5"
+            fill="#899a9e"
+            stroke="#16706B"
+            stroke-width="1.7"/>
+
+    <!-- Display -->
+
+    <rect x="783" y="290"
+          width="164" height="99"
+          rx="6"
+          fill="#22343d"
+          stroke="#16706B"
+          stroke-width="2"/>
+
+    <g fill="#e7f5f3" font-size="18">
+      <text x="794" y="316">
+        VO<tspan dy="5" font-size="13">2</tspan><tspan
+        dy="-5" font-size="18"> 245 mL/min</tspan>
+      </text>
+
+      <text x="794" y="343">
+        VCO<tspan dy="5" font-size="13">2</tspan><tspan
+        dy="-5" font-size="18"> 201 mL/min</tspan>
+      </text>
+
+      <text x="794" y="370">
+        RQ 0.82
+      </text>
+    </g>
+
+    <!-- Lower cart compartment -->
+
+    <rect x="783" y="402"
+          width="164" height="32"
+          rx="4"
+          fill="#e1ebea"
+          stroke="#9ab9b5"
+          stroke-width="1.5"/>
+
+    <path d="M843 412 H887"
+          fill="none"
+          stroke="#779c98"
+          stroke-width="2.5"/>
+
+    <!-- Cart base and wheels -->
+
+    <rect x="758" y="449"
+          width="214" height="10"
+          rx="4"
+          fill="#d0dfdd"
+          stroke="#16706B"
+          stroke-width="2"/>
+
+    <path d="M792 459 V468
+             M938 459 V468"
+          fill="none"
+          stroke="#5a626b"
+          stroke-width="5"/>
+
+    <circle cx="792" cy="477" r="10"
+            fill="#5a626b"/>
+
+    <circle cx="938" cy="477" r="10"
+            fill="#5a626b"/>
+
+    <circle cx="792" cy="477" r="4"
+            fill="#c5cdd3"/>
+
+    <circle cx="938" cy="477" r="4"
+            fill="#c5cdd3"/>
+
+    <!-- Labels and leader lines -->
+
+    <g fill="none"
+       stroke="#5a626b"
+       stroke-width="1.2">
+
+      <path d="M262 72 V125 L268 148"/>
+
+      <path d="M330 110 L318 171"/>
+
+      <path d="M422 145 L402 165"/>
+
+      <path d="M554 214 V233"/>
+
+    </g>
+
+    <g fill="#1f3a5f"
+       text-anchor="middle">
+
+      <text x="262" y="63">Nose clip</text>
+
+      <text x="336" y="101">Mouthpiece</text>
+
+      <text x="432" y="137">Flow sensor</text>
+
+      <text x="554" y="205">Gas sampling line</text>
+
+      <text x="865" y="230"
+            font-size="21"
+            font-weight="bold">
+        Metabolic cart
+      </text>
+
+      <text x="865" y="253"
+            font-size="15">
+        O<tspan
+        dy="5" font-size="13">2</tspan><tspan
+        dy="-5" font-size="15"> and CO</tspan><tspan
+        dy="5" font-size="13">2</tspan><tspan
+        dy="-5" font-size="15"> analyzers</tspan>
+      </text>
+
+    </g>
+
   </g>
 </svg>
