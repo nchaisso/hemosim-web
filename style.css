@@ -73,12 +73,15 @@ table.grid td.rh{text-align:left;font-weight:700;background:#f4f6f9}
 .figframe b{color:var(--red)}.figframe .src{display:block;font-size:12px;color:#a98;margin-top:6px}
 .fig{margin:20px 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center}
 .fig img{max-width:520px;width:100%;height:auto;border-radius:4px}
+.fig video{display:block;width:100%;height:auto;border-radius:4px}
+.callout .figsrc{display:block;text-align:center;font-size:13px;color:var(--muted)}
 .fig img.w400{max-width:400px}
 .fig img.w640{max-width:640px}
 .fig img.wfull{max-width:100%}
 .figpair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
 .figpair img{max-width:100%;width:100%;height:auto;border-radius:4px}
-@media(max-width:640px){.figpair{grid-template-columns:1fr}}
+.figpair.hearttrace{grid-template-columns:1fr 2.6fr}
+@media(max-width:640px){.figpair,.figpair.hearttrace{grid-template-columns:1fr}}
 .callout.insight{border-left-color:var(--insight);background:#eef6f5}
 .callout.insight .tag{color:var(--insight);display:inline-block;vertical-align:middle;margin-right:9px}
 .callout .insighticon{width:34px;height:auto;vertical-align:-10px;margin-right:9px}
