@@ -89,7 +89,8 @@ Every page carries the same header: the HemoSim brand linking to `index.html`,
 the menu (`details.modmenu`, which replaced the stepper pills on 2026-12-23 and
 lists Home, the Novice modules with the N7 topics, and the Disclaimer), and the
 Feedback link (`a.fb`). Every page ends with the one-line disclaimer footer and
-`site.js`, which only closes the menu. New pages must include all of these, and a
+`site.js`, which closes the menu and loads the GoatCounter visit counter (account
+`hemosim`, added 2026-12-23). The feedback form on `feedback.html` is a Tally embed. New pages must include all of these, and a
 new module must be added to the menu on every page. `disclaimer.html` is Neal's
 to approve: do not change its wording without asking. `team.html` is linked from the home page only, at
 Neal's request.

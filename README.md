@@ -92,7 +92,7 @@ repository and open `index.html` in any browser.
 | `index.html` | Landing page and level selector |
 | `n*.html` | The published module pages. The Core drafts (`i*.html`) are kept on the `core-draft` branch until they are released. |
 | `team.html`, `feedback.html`, `disclaimer.html`, `construction.html` | The authors, the feedback page, the disclaimer, and the notice shown for pathways that are not yet released |
-| `site.js` | A few lines that close the header menu. The site works without it. |
+| `site.js` | A few lines that close the header menu and load a cookie-free visit counter (GoatCounter). The site works without it. |
 | `style.css` | The single shared stylesheet |
 | `bannerA.svg`, `bannerB.svg`, `banner-preview.html` | Banner artwork and a page for comparing the two |
 | `img/` | Figures used by the pages |
