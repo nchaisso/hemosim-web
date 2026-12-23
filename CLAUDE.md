@@ -50,6 +50,14 @@ stop at any level and still have a correct model.
 Every module in the N1-N8 modules works the Assess, hypothesize, test rubric. Present the physiologic
 problem, force a prediction, then test it. Do not lead with the answer.
 
+That rubric and the ACT method belong to the Novice pathway. Do not present either
+as how the whole site works, on the home page or in any other site-wide copy (Neal,
+2026-12-23). The site-wide message is: read the modules in order because each
+builds on the last, Core builds on Novice, and the goal is that every critical
+care, pulmonary and critical care, and cardiology physician understands the
+concepts in both pathways by the end of fellowship, since they are the
+fundamental heart-lung physiology of those specialties.
+
 The Informed (I) and Expert (E) pathways do not. They are hemodynamic physiology
 rather than the steps of shock assessment, they assume the Novice pathway has
 been read, and they are pitched at a respected critical care physician: detailed,

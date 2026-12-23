@@ -187,10 +187,11 @@ main.home h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
 a.lvl:hover{text-decoration:none;transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,58,95,.16)}
 .lvl .meta{font-size:12.5px;font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.8px;margin:0 0 12px}
 .lvl.soon{opacity:.72}
-.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.steps2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
 .s3{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:10px;padding:18px 18px 6px;position:relative;overflow:hidden}
-.s3 .big{position:absolute;right:10px;top:-14px;font-size:84px;font-weight:800;line-height:1;color:var(--navy);opacity:.07}
 .s3 p{font-size:15px;color:#33383e}
+.goal{background:#eef2f7;border-left:4px solid var(--navy);border-radius:10px;padding:18px 20px 6px;margin-top:16px}
+.goal p:not(.eyebrow){font-size:16.5px;color:#22303f}
 .modgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
 .mod{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
 .mod:hover{text-decoration:none;border-color:var(--navy2);transform:translateX(3px);box-shadow:0 4px 14px rgba(31,58,95,.1)}
@@ -211,6 +212,6 @@ main.home .teamband h2{color:#fff;border-left-color:#ff8a7a;font-size:26px}
 .teamband p{opacity:.92}
 .fbcta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:18px 20px}
 .fbcta p{margin:0;font-size:15px;color:#33383e}
-@media(max-width:640px){.steps3,.modgrid{grid-template-columns:1fr}.teamband .wrap,.fbcta{flex-direction:column;align-items:flex-start}.tb-photos img{width:92px;height:92px}}
+@media(max-width:640px){.steps2,.modgrid{grid-template-columns:1fr}.teamband .wrap,.fbcta{flex-direction:column;align-items:flex-start}.tb-photos img{width:92px;height:92px}}
 iframe.tally{display:block;border:0;margin:10px 0 0}
 .formnote{font-size:13.5px;color:var(--muted)}
