@@ -302,3 +302,26 @@ main .ask .ask-opts,main .ask ul{list-style:none;margin:0;padding:0}
 .ask-shock li{font-size:15px;margin:0 0 4px}
 .ask-on .ask-scn,.ask-on .ask-shock{display:none}
 @media(max-width:640px){.ask{padding:14px 14px 12px}.ask-body{grid-template-columns:1fr}.ask-cell{grid-template-columns:62px minmax(0,1fr)}.ask-cell .ask-note{grid-column:1/-1}}
+/* Tracings drawn by questions.js for the "read the tracing" questions, and room for the sticky header when a control is focused. */
+.ask,.ask button,.ask label{scroll-margin-top:72px}
+.ask-fig{margin:0 0 12px}
+.ask-trace{display:block;width:100%;max-width:600px;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
+.ask-trace .grid{stroke:#e9e6e0;stroke-width:1}
+.ask-trace .tick{font-size:13px;fill:var(--muted)}
+.ask-trace .ttl{font-size:14px;font-weight:700;fill:var(--navy)}
+.ask-trace .p{fill:none;stroke:#b0124f;stroke-width:2.2;stroke-linejoin:round}
+.ask-trace .ecg{fill:none;stroke:#3f4650;stroke-width:1.3;stroke-linejoin:round}
+.ask-trace .band{fill:#eef2f7}
+.ask-trace .cue{stroke:var(--navy);stroke-width:1.5;stroke-dasharray:5 4}
+.ask-trace .mark,.ask-trace .hit{cursor:pointer}
+.ask-trace .mark circle{fill:#fff;stroke:var(--navy);stroke-width:2}
+.ask-trace .mark text{font-size:13px;font-weight:700;fill:var(--navy);text-anchor:middle}
+.ask-trace .mark.is-right circle{fill:var(--insight);stroke:var(--insight)}
+.ask-trace .mark.is-right text{fill:#fff}
+.ask-trace .mark.is-wrong circle{fill:#fdf6ea;stroke:#c9862b}
+.ask-trace .mark.is-wrong text{fill:#8a560f}
+.ask-trace .hit{fill:transparent;stroke:transparent;stroke-width:2}
+.ask-trace .hit:hover{stroke:#cdd6e2}
+.ask-trace .hit.is-right{fill:rgba(22,112,107,.07);stroke:var(--insight)}
+.ask-trace .hit.is-wrong{fill:rgba(201,134,43,.09);stroke:#c9862b}
+.ask-figcap{font-size:12.5px;color:var(--muted);margin:6px 0 0}
