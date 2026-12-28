@@ -111,3 +111,28 @@ Neal's request.
 
 Commit in small, described increments. Before any change that touches more than
 three files, say what you intend to do and wait for confirmation.
+
+## Interactive questions
+
+Draft only, on the `questions-draft` branch. They are not on `main` and not on the
+site, and they go there only when Neal releases them (2026-12-28).
+
+- Questions are insertions. They never require a change to module text, and module
+  text is never edited to suit a question (Neal, 2026-12-28). Where a question and
+  the module do not line up, change the question.
+- They teach and do not obstruct. Nothing is gated, scored, stored or sent. No
+  confidence rating and no free-text answers (Neal, 2026-12-23).
+- Each question is a `div.ask` written as plain HTML in its page and enhanced by
+  `questions.js`, so every answer and explanation still reads as text without the
+  script. The formats and their markup are described at the top of `questions.js`.
+- From N2 on, a module opens with one question on the module before it
+  ("Looking back at ...").
+- Item writing: one concept per question, a stem that can be answered before the
+  options are read, three plausible options unless a fourth is a real
+  misconception, an explanation for every option, no absolute terms, no "all of
+  the above", options of similar length, and the position of the answer varied.
+- `data-verdict="off"` shows the answer and the reasons without calling the
+  reader's own choice right or wrong. Use it for multi-part exercises where more
+  than one combination can be defended.
+- The tracings in "Read the tracing" questions are schematics drawn by
+  `questions.js`, not recordings.
